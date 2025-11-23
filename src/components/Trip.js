@@ -62,7 +62,7 @@ const animationSpeed = 0.5;
 const mapStyle = "mapbox://styles/spear5306/ckzcz5m8w002814o2coz02sjc";
 
 // Mapbox API 토큰 
-const MAPBOX_TOKEN = `pk.eyJ1Ijoic2hlcnJ5MTAyNCIsImEiOiJjbG00dmtic3YwbGNoM2Zxb3V5NmhxZDZ6In0.ZBrAsHLwNihh7xqTify5hQ`;
+const MAPBOX_TOKEN = `pk.eyJ1IjoicmxhZ3VzZG45NTI0IiwiYSI6ImNtYm94cHYzejFyazIydnF4cTRtd3V6N3kifQ.Fivy-kt5udqOUWZb_UGwwQ`;
 
 const returnAnimationTime = (time) => {
     if (time > maxTime) {
@@ -103,7 +103,7 @@ const Trip = (props) => {
   const [animation] = useState({});
 
   const trip = props.trip;
-  // const trip = currData(props.trip, time);  // 현재 시간에 해당하는 trip만 표시 
+  // const trip = currData(props.trip, time);  // 현재 시간에 해당하는 trip만 표시 (선택사항)
 
   const animate = useCallback(() => {
     setTime((time) => returnAnimationTime(time));
